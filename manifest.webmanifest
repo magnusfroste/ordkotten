@@ -1,0 +1,11 @@
+{
+  "name": "Ordkotten – ord och begrepp",
+  "short_name": "Ordkotten",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f4ea",
+  "theme_color": "#2f7d6d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

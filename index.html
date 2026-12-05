@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar). -->
+  <title>Ordkotten – ord och begrepp</title>
+  <meta name="description" content="En bildordbok och ordlekar för förskolan: tryck på saker i sex rum och hör vad de heter, hitta rätt bild och lek med motsatser. Allt läses upp.">
+  <meta name="theme-color" content="#2f7d6d">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="bar">
+      <div class="progress" id="progress-wrap" role="progressbar" aria-label="Hur långt du har kommit" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" hidden>
+        <div class="progress-fill" id="progress"></div>
+      </div>
+      <span class="spacer"></span>
+      <button class="icon-button" id="home" type="button" aria-label="Till början" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5h3v5h5V10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: Kotten and four games, chosen by their pictures -->
+    <section class="screen" id="start">
+      <div class="hello">
+        <img class="kotten" id="start-kotten" src="kotten/hej.svg" alt="Kotten vinkar">
+        <button class="icon-button speak" id="start-speak" type="button" aria-label="Lyssna på Kotten">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <h1 id="title">Ordkotten</h1>
+      <div class="games">
+        <button class="game" type="button" data-game="rum" aria-label="Rummen: tryck och hör orden">
+          <span class="game-pics"><img src="bilder/mossa.svg" alt=""><img src="bilder/apple.svg" alt=""></span>
+          <span class="game-name">Rummen</span>
+        </button>
+        <button class="game" type="button" data-game="var" aria-label="Var är …? Hitta bilden">
+          <span class="game-pics"><img src="kotten/granskar.svg" alt=""><img src="bilder/boll.svg" alt=""></span>
+          <span class="game-name">Var är …?</span>
+        </button>
+        <button class="game" type="button" data-game="vad" aria-label="Vad är det här? Välj ordet">
+          <span class="game-pics"><img src="bilder/kopp.svg" alt=""><span class="ear" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></span>
+          <span class="game-name">Vad är det?</span>
+        </button>
+        <button class="game" type="button" data-game="mots" aria-label="Motsatser: stor och liten, full och tom, varm och kall">
+          <span class="game-pics opp"><img src="bilder/elefant.svg" alt=""><img class="tiny" src="bilder/elefant.svg" alt=""></span>
+          <span class="game-name">Motsatser</span>
+        </button>
+      </div>
+      <p class="stars" id="best" aria-live="polite"></p>
+      <p class="trains">Tränar: ordförråd och begrepp – språk i Lpfö 18</p>
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <p class="today" id="today"></p>
+        <p><b>Vad barnet övar (Lpfö 18):</b> förskolan ska ge varje barn förutsättningar att utveckla ”ett nyanserat talspråk, ordförråd och begrepp”, och barn med ett annat modersmål ska få utveckla både svenskan och sitt modersmål. Här möter barnet 24 vardagsord i sex rum – köket, kläder, kroppen, leksaker, ute och mat – alltid med <i>en</i> eller <i>ett</i> (”en mössa”, ”ett äpple”), och begreppen stor och liten, full och tom, varm och kall.</p>
+        <p><b>Fyra lekar:</b> <i>Rummen</i> – tryck på en sak och hör vad den heter. <i>Var är …?</i> – Kotten frågar efter en sak, barnet trycker på rätt bild (först två bilder, sedan fler och från samma rum). <i>Vad är det här?</i> – en bild och två ord att lyssna på; barnet väljer ordet som passar. <i>Motsatser</i> – vilken är stor, full eller varm?</p>
+        <p><b>Allt hörs:</b> barnet behöver inte kunna läsa. Kotten läser upp allt och högtalarknappen säger det igen. Vid fel får barnet en vänlig ledtråd; efter två försök visar Kotten svaret. Ingen tid, inga poäng att förlora. Orden under bilderna är för dig.</p>
+        <p><b>Prata om orden hemma – på vilket språk som helst:</b></p>
+        <ul>
+          <li>Säg ordet på ert eget språk också: ”mössa – och hur säger vi hemma?” Ett barn som kan ordet på ett språk lär sig det lättare på nästa. Alla språk barnet har är en styrka.</li>
+          <li>Leta efter sakerna på riktigt: ”Var är din mössa? Var är koppen?” – i hallen, vid maten, i badet.</li>
+          <li>Lek motsatser i vardagen: full och tom mugg, stor och liten sko, varmt och kallt vatten. Låt barnet känna och säga själv.</li>
+        </ul>
+        <p><b>Gratis – ingen reklam, inga köp, inget sparas utanför enheten.</b> Bara hur långt barnet kommit sparas, och bara på den här enheten. Inga konton, inga uppgifter om barnet.</p>
+        <p class="credit" id="voice-credit">Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.</p>
+        <p class="credit">Bilder: Shipholm (draw) och egna. Kotten: Skolappar.</p>
+      </details>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- The rooms: pick a room, then tap the things in it -->
+    <section class="screen" id="rooms" hidden>
+      <div class="room-picker" id="room-picker"></div>
+    </section>
+
+    <section class="screen" id="room" hidden>
+      <div class="ask">
+        <img class="kotten small" id="room-kotten" src="kotten/vantar.svg" alt="Kotten">
+        <p class="caption" id="room-name"></p>
+        <button class="icon-button speak" id="room-speak" type="button" aria-label="Lyssna igen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="room-grid" id="room-grid"></div>
+      <div class="room-nav">
+        <button class="nav-button" id="room-prev" type="button" aria-label="Förra rummet">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="room-dots" id="room-dots" aria-hidden="true"></div>
+        <button class="nav-button" id="room-next" type="button" aria-label="Nästa rum">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- A task: Kotten asks, the pictures answer -->
+    <section class="screen" id="task" hidden>
+      <div class="ask">
+        <img class="kotten small" id="task-kotten" src="kotten/vantar.svg" alt="Kotten">
+        <p class="caption" id="caption"></p>
+        <button class="icon-button speak" id="speak" type="button" aria-label="Lyssna igen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="stage" id="stage"></div>
+      <div class="choices" id="choices"></div>
+      <p class="feedback" id="feedback" aria-live="assertive"></p>
+    </section>
+
+    <!-- The end of a round: Kotten cheers -->
+    <section class="screen" id="done" hidden>
+      <div class="reward" id="reward" aria-hidden="true"></div>
+      <img class="kotten big" src="kotten/jublar.svg" alt="Kotten jublar">
+      <p class="stars" id="result"></p>
+      <div class="done-buttons">
+        <button class="primary" id="again" type="button" aria-label="En gång till">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95M19 4.5v4h-4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>En gång till</span>
+        </button>
+        <button class="secondary" id="other" type="button" aria-label="Andra lekar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h5v-5h3v5h5V10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Andra lekar</span>
+        </button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+[
+ {
+  "id": "hej",
+  "text": "Hej! Jag är Kotten. Nu ska vi lära oss nya ord. Tryck på en bild."
+ },
+ {
+  "id": "ord-kastrull",
+  "text": "En kastrull."
+ },
+ {
+  "id": "ord-glas",
+  "text": "Ett glas."
+ },
+ {
+  "id": "ord-stol",
+  "text": "En stol."
+ },
+ {
+  "id": "ord-kopp",
+  "text": "En kopp."
+ },
+ {
+  "id": "ord-mossa",
+  "text": "En mössa."
+ },
+ {
+  "id": "ord-sko",
+  "text": "En sko."
+ },
+ {
+  "id": "ord-strumpa",
+  "text": "En strumpa."
+ },
+ {
+  "id": "ord-jacka",
+  "text": "En jacka."
+ },
+ {
+  "id": "ord-hand",
+  "text": "En hand."
+ },
+ {
+  "id": "ord-oga",
+  "text": "Ett öga."
+ },
+ {
+  "id": "ord-ora",
+  "text": "Ett öra."
+ },
+ {
+  "id": "ord-mun",
+  "text": "En mun."
+ },
+ {
+  "id": "ord-nalle",
+  "text": "En nalle."
+ },
+ {
+  "id": "ord-boll",
+  "text": "En boll."
+ },
+ {
+  "id": "ord-bil",
+  "text": "En bil."
+ },
+ {
+  "id": "ord-trumma",
+  "text": "En trumma."
+ },
+ {
+  "id": "ord-sol",
+  "text": "En sol."
+ },
+ {
+  "id": "ord-blomma",
+  "text": "En blomma."
+ },
+ {
+  "id": "ord-trad",
+  "text": "Ett träd."
+ },
+ {
+  "id": "ord-hus",
+  "text": "Ett hus."
+ },
+ {
+  "id": "ord-apple",
+  "text": "Ett äpple."
+ },
+ {
+  "id": "ord-banan",
+  "text": "En banan."
+ },
+ {
+  "id": "ord-agg",
+  "text": "Ett ägg."
+ },
+ {
+  "id": "ord-morot",
+  "text": "En morot."
+ },
+ {
+  "id": "var-kopp",
+  "text": "Var är koppen? Tryck på koppen."
+ },
+ {
+  "id": "var-kastrull",
+  "text": "Var är kastrullen? Tryck på kastrullen."
+ },
+ {
+  "id": "var-mossa",
+  "text": "Var är mössan? Tryck på mössan."
+ },
+ {
+  "id": "var-jacka",
+  "text": "Var är jackan? Tryck på jackan."
+ },
+ {
+  "id": "var-hand",
+  "text": "Var är handen? Tryck på handen."
+ },
+ {
+  "id": "var-oga",
+  "text": "Var är ögat? Tryck på ögat."
+ },
+ {
+  "id": "var-boll",
+  "text": "Var är bollen? Tryck på bollen."
+ },
+ {
+  "id": "var-nalle",
+  "text": "Var är nallen? Tryck på nallen."
+ },
+ {
+  "id": "var-trad",
+  "text": "Var är trädet? Tryck på trädet."
+ },
+ {
+  "id": "var-hus",
+  "text": "Var är huset? Tryck på huset."
+ },
+ {
+  "id": "var-apple",
+  "text": "Var är äpplet? Tryck på äpplet."
+ },
+ {
+  "id": "var-banan",
+  "text": "Var är bananen? Tryck på bananen."
+ },
+ {
+  "id": "rum-intro",
+  "text": "Tryck på en sak, så säger jag vad den heter."
+ },
+ {
+  "id": "var-intro",
+  "text": "Nu leker vi Var är. Lyssna noga och tryck på rätt bild."
+ },
+ {
+  "id": "vad-fraga",
+  "text": "Vad är det här? Lyssna, och tryck på rätt ord."
+ },
+ {
+  "id": "mots-intro",
+  "text": "Nu leker vi motsatser. Stor och liten. Full och tom. Varm och kall."
+ },
+ {
+  "id": "mots-stor",
+  "text": "Vilken är stor? Tryck på den stora."
+ },
+ {
+  "id": "mots-liten",
+  "text": "Vilken är liten? Tryck på den lilla."
+ },
+ {
+  "id": "mots-full",
+  "text": "Vilken är full? Tryck på den som är full."
+ },
+ {
+  "id": "mots-tom",
+  "text": "Vilken är tom? Tryck på den som är tom."
+ },
+ {
+  "id": "mots-varm",
+  "text": "Vad är varmt? Tryck på det som är varmt."
+ },
+ {
+  "id": "mots-kall",
+  "text": "Vad är kallt? Tryck på det som är kallt."
+ },
+ {
+  "id": "ja-1",
+  "text": "Ja! Precis!"
+ },
+ {
+  "id": "ja-2",
+  "text": "Ja, bra lyssnat!"
+ },
+ {
+  "id": "nastan",
+  "text": "Nästan! Försök igen."
+ },
+ {
+  "id": "titta",
+  "text": "Titta, här är den."
+ },
+ {
+  "id": "igen",
+  "text": "Vad duktig du är! Vill du leka en gång till?"
+ }
+]
